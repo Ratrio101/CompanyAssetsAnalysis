@@ -109,6 +109,8 @@ namespace CompanyAssetsAnalysis
             Console.WriteLine("Для начала работы используйте команды ниже.");
             Console.WriteLine("Введите '8' для просмотра всех доступных команд.");
             Console.WriteLine("==========================================\n");
+            Console.WriteLine("Для продолжения нажмите любую клавишу...");
+            Console.ReadKey();
         }
 
         static void ShowMenu() // показ главного меню с возможностью выбора команды
